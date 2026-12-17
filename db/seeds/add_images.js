@@ -1956,6 +1956,22 @@ exports.seed = async function(knex) {
     {id:1933,name:"bierstadt-015.jpg",image_path:"/images/slideshow/",keywords:"bierstadt",description:"Bierstadt trail-head pictures.",order:14,property_id:1,title_id:99},
     {id:1934,name:"bierstadt-016.jpg",image_path:"/images/slideshow/",keywords:"bierstadt",description:"Bierstadt and Evans Sawtooth Ridgeline.",order:15,property_id:1,title_id:99},
     {id:1935,name:"bierstadt-017.jpg",image_path:"/images/slideshow/",keywords:"bierstadt",description:"Bierstadt trail-head pictures.",order:16,property_id:1,title_id:99},
-    {id:1936,name:"bierstadt-018.jpg",image_path:"/images/slideshow/",keywords:"bierstadt",description:"Beers at Bierstadt Lagerhous.",order:17,property_id:3,title_id:99}
+    {id:1936,name:"bierstadt-018.jpg",image_path:"/images/slideshow/",keywords:"bierstadt",description:"Beers at Bierstadt Lagerhous.",order:17,property_id:3,title_id:99},
+
+    {id:1937,name:"sherman-2026_01.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"One the Ridgeline.",order:0,property_id:6,title_id:101},
+    {id:1938,name:"sherman-2026_02.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Taking in the view.",order:1,property_id:5,title_id:101},
+    {id:1939,name:"sherman-2026_03.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Heading over to the real summit.",order:2,property_id:6,title_id:101},
+    {id:1940,name:"sherman-2026_04.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"On Top.",order:3,property_id:6,title_id:101},
+    {id:1941,name:"sherman-2026_05.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Snack Time.",order:4,property_id:6,title_id:101},
+    {id:1942,name:"sherman-2026_06.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Looking over to Leadville and Turquoise Lake.",order:5,property_id:6,title_id:101},
+    {id:1943,name:"sherman-2026_07.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Looking towards DeCaLiBron.",order:6,property_id:6,title_id:101},
+    {id:1944,name:"sherman-2026_08.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Back out to Fairplay.",order:7,property_id:6,title_id:101},
+    {id:1945,name:"sherman-2026_09.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Mount Elbert on the Left.",order:8,property_id:6,title_id:101},
+    {id:1946,name:"sherman-2026_10.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"La Plata Left, Elbert Center, and Massive Right.",order:9,property_id:6,title_id:101},
+    {id:1947,name:"sherman-2026_11.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Back to warmer and sunnier parts of the mountain.",order:10,property_id:6,title_id:101},
+    {id:1948,name:"sherman-2026_12.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"One for the books.",order:11,property_id:6,title_id:101},
+    {id:1949,name:"sherman-2026_13.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Blue skies now.",order:12,property_id:6,title_id:101},
+    {id:1950,name:"sherman-2026_14.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"One last selfie.",order:13,property_id:6,title_id:101},
+    {id:1951,name:"sherman-2026_15.jpg",image_path:"/images/slideshow/",keywords:"sherman 2026",description:"Wahoo Element Tracker.",order:14,property_id:6,title_id:101},
   ]);
 };

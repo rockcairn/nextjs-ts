@@ -465,5 +465,10 @@ exports.seed = async function (knex) {
       keywords: 'princeton 2025',
       title: 'Mount Princeton - South Fork Trip, June 17, 2025',
     },
+    {
+      id: 101,
+      keywords: 'sherman 2026',
+      title: 'Mount Sherman - Fairplay Trip September 26, 2026',
+    },
   ]);
 };

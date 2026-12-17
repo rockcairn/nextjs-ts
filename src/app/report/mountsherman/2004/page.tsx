@@ -25,10 +25,18 @@ export default function Page() {
             Tenmile Range
           </Link>
         </li>
-         <li className="climbing-report-range">
+        <li className="climbing-report-range">
           <Link
             className="climbing hover:underline hover:underline-offset-4"
-            href="2004"
+            href="2026"
+          >
+            2026 Report
+          </Link>
+        </li>
+        <li className="climbing-report-range">
+          <Link
+            className="climbing hover:underline hover:underline-offset-4"
+            href="2002"
           >
             2002 Report
           </Link>
